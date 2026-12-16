@@ -1,0 +1,9 @@
+Databricks Free Edition notebook run — output transcribed by the portfolio author
+Date: 2026-12-16
+SQL backend: Spark SQL
+Run ID: 79e9da389f91407b
+Validated ledger rows: 2160
+Statements generated: 2
+
+The reported run ID and counts match the verified local run. The executed notebook
+export should be added alongside this record for direct reproduction and review.

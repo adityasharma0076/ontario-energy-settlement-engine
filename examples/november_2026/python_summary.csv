@@ -1,0 +1,4 @@
+site_id,intervals,import_kwh,export_kwh,import_cost_cents,export_credit_cents,service_fee_cents,net_due_cents
+SITE-001,720,885866,0,4984709,0,221559,5206268
+SITE-002,720,634333,0,3602373,0,158668,3761041
+SITE-003,720,211823,65794,1289324,355179,53029,987174

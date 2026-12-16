@@ -1,0 +1,2 @@
+site_id,intervals,import_kwh,export_kwh,import_cost_cents,export_credit_cents,service_fee_cents,net_due_cents,sql_due_cents,sql_mismatch_fields,reference_due_cents,reference_statement_id,variance_cents,status,hold_reason
+SITE-003,720,211823,65794,1289324,355179,53029,987174,987174,,988424,LEGACY-DEMO-SITE-003,-1250,HELD,Legacy statement variance

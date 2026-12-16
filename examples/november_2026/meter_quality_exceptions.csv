@@ -1,0 +1,5 @@
+code,site_id,delivery_date,hour,detail
+DUPLICATE_KEY,SITE-001,2026-11-01,1,2 rows for the same site/date/hour
+MISSING_KEY,SITE-001,2026-11-01,5,No reading for expected interval
+INVALID_METER,SITE-003,2026-11-01,14,Meter readings outside 0–2400 kWh per hourly interval
+INVALID_METER,SITE-003,2026-11-01,9,Meter readings outside 0–2400 kWh per hourly interval

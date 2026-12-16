@@ -1,0 +1,64 @@
+{
+  "run_id": "79e9da389f91407b",
+  "snapshot_sha256": "79e9da389f91407ba19e035e415117c36cc06d2a3c249272d13c644fd998c375",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "currency": "CAD",
+  "service_fee_cents_mwh": 250,
+  "meter_seed": 1729,
+  "rounding": "half away from zero per hourly monetary component",
+  "pricing": "illustrative customer contract indexed to DA Ontario zonal energy price",
+  "customer_meter_reference": "simulated",
+  "raw_market_reports": 30,
+  "validated_price_intervals": 720,
+  "dirty_meter_rows": 2160,
+  "quality_exceptions": 4,
+  "dirty_run_blocked": true,
+  "corrected_meter_intervals": 2160,
+  "clean_quality_exceptions": 0,
+  "ledger_rows": 2160,
+  "sql_customer_totals_matching": 3,
+  "statements_reconciled": 2,
+  "statements_held": 1,
+  "net_due_all_cents": 9954483,
+  "net_due_released_demo_cents": 8967309,
+  "held_variance_cents": -1250,
+  "controls": [
+    {
+      "control": "complete unique price hours",
+      "status": "PASS"
+    },
+    {
+      "control": "seeded dirty-meter gate",
+      "status": "PASS"
+    },
+    {
+      "control": "clean-meter coverage and range",
+      "status": "PASS"
+    },
+    {
+      "control": "SQL independent reconciliation",
+      "status": "PASS"
+    },
+    {
+      "control": "legacy statement release gate",
+      "status": "HELD"
+    }
+  ],
+  "release_policy": "only exact SQL and legacy mock matches receive demonstration PDFs",
+  "output_sha256": {
+    "held_settlements.csv": "88e596526bb070a3a32d355a4b2a2055598318de319000c15e47edb11f4c70b4",
+    "legacy_reference_simulated.csv": "f04d8e5d33e70209be3c8ae1da3c55976f94c32e69ebaeea260f7d020019b660",
+    "market_prices.csv": "c7e6fdf5ad621e0a0b4721b87edc78e2cc84742491354fe49e544b6eb16c73e2",
+    "meter_corrected_fixture.csv": "69540370875133838d728ca8b9e4208bef40a72b7f65d97455e051a3d673a4af",
+    "meter_quality_exceptions.csv": "2b468e7d9693b078f11d040d7677576f61b212293871bc66f028d7687c3debfe",
+    "meter_raw_dirty.csv": "751a40d8d7c4cb6a602ff2b9f391cbdaf1ee82da8a2fd7c635fbc7c01d49e94f",
+    "python_summary.csv": "6c95db13eecf27a0a309731d491eed19e3401ef3e3203ac5141387b2671d7148",
+    "reconciliation_report.csv": "4b0f16225128d7a32eafa06c3bf1f34a8128b7ddbe56b92f0620ff093be7bc79",
+    "settlement_interval_ledger.csv": "a221156d5c46ba81d2db76b8c5b98b089f7ab4a7283b7103dedbaac9cd89877b",
+    "source_manifest.csv": "6b111e7a74715c707232c1b86cfccee66cdac4a791260a8eb728f95aa967ad48",
+    "sql_summary.csv": "6c95db13eecf27a0a309731d491eed19e3401ef3e3203ac5141387b2671d7148",
+    "statements/SITE-001_demo_statement.pdf": "750eefe471bc8124f4453340ef962b559337506b3fe9c47305dafaa20aa8b002",
+    "statements/SITE-002_demo_statement.pdf": "b639b74234b4b04721c54678df2d11a1daf9b7e8da4736c0250cd76138b6f6c9"
+  }
+}

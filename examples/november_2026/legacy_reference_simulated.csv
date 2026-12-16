@@ -1,0 +1,4 @@
+site_id,reference_statement_id,reference_due_cents,reference_type
+SITE-001,LEGACY-DEMO-SITE-001,5206268,simulated_legacy
+SITE-002,LEGACY-DEMO-SITE-002,3761041,simulated_legacy
+SITE-003,LEGACY-DEMO-SITE-003,988424,simulated_legacy
